@@ -1,6 +1,6 @@
 # PaperTrader API
 
-> Backend API for a simulated stock & algorithmic trading platform. Build with TypeScript, NestJS, Drizzle ORM, PostgreSQL, Socket.io & Docker *(HOGENT Applied Computer Science project, graded 18/20)*.
+Backend API for a simulated stock & algorithmic trading platform. Build with TypeScript, NestJS, Drizzle ORM, PostgreSQL, Socket.io & Docker *(HOGENT Applied Computer Science project, graded 18/20)*.
 
 ## Overview & Purpose
 
@@ -50,7 +50,7 @@ pnpm seed
 * **Swagger Docs:** `http://localhost:3000/docs`
 * **Live Ticker Demo:** `http://localhost:3000/scripts/test-sockets.html`
 
-> **Local seed accounts:** `test@admin.com` / `password1234` and `test@user.com` / `password123`
+**Local seed accounts:** `test@admin.com` / `password1234` and `test@user.com` / `password123`
 
 ## Running E2E Tests
 
