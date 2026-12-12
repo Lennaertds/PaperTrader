@@ -1,6 +1,6 @@
 # PaperTrader API
 
-> Backend API for a simulated stock & algorithmic trading platform — built with TypeScript, NestJS, Drizzle ORM, PostgreSQL, Socket.io & Docker *(HOGENT Applied Computer Science project, graded 18/20)*.
+Backend API for a simulated stock & algorithmic trading platform — built with TypeScript, NestJS, Drizzle ORM, PostgreSQL, Socket.io & Docker *(HOGENT Applied Computer Science project, graded 18/20)*.
 
 PaperTrader lets users practice trading with virtual capital alongside automated trading bots, live market data synchronization, and real-time WebSocket price streams.
 
